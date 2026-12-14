@@ -1,0 +1,4 @@
+[project]
+name = "wakep"
+version = "0.1.0"
+description = "wakep: compact http utility for cache lint (python)"
